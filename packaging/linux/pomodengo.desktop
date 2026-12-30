@@ -1,0 +1,24 @@
+[Desktop Entry]
+Type=Application
+Name=Pomodengo
+GenericName=Temporizador de foco
+Comment=Pomodoro e pausas de bem-estar na companhia de cães e gatos em pixel art
+Exec=pomodengo
+Icon=pomodengo
+Terminal=false
+Categories=Utility;Clock;
+Keywords=pomodoro;foco;pausa;alongamento;timer;cachorro;gato;
+StartupWMClass=pomodengo
+Actions=toggle;eye;stretch;
+
+[Desktop Action toggle]
+Name=Iniciar ou pausar o foco
+Exec=pomodengo --alternar
+
+[Desktop Action eye]
+Name=Descansar os olhos agora
+Exec=pomodengo --olhos
+
+[Desktop Action stretch]
+Name=Alongar agora
+Exec=pomodengo --alongar

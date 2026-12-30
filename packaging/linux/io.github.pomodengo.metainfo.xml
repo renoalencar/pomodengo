@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.pomodengo</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Pomodengo</name>
+  <summary>Pomodoro e pausas de bem-estar na companhia de cães e gatos em pixel art</summary>
+  <description>
+    <p>Um temporizador de foco com pausas para os olhos e para o corpo, na companhia de até três pets. Funciona sem internet e guarda tudo no seu computador.</p>
+  </description>
+  <launchable type="desktop-id">pomodengo.desktop</launchable>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="2.0.0" date="2026-12-30"/>
+<release version="1.3.0" date="2026-12-29"/>
+<release version="1.2.0" date="2026-12-29"/>
+<release version="1.1.0" date="2026-12-29"/></releases>
+</component>
