@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/icons/pomodengo.png" width="160" alt="Ícone do Pomodengo: Tina e Kim em pixel art"></p>
 <h1 align="center">Pomodengo</h1>
-<p align="center">Um Pomodoro com pausas para os olhos e para o corpo, na companhia de sete mascostes.</p>
+<p align="center">Um Pomodoro com pausas para os olhos e para o corpo, na companhia de sete mascotes.</p>
 
 ![Janela principal nos temas claro e escuro e modo compacto](docs/img/principal.png)
 
